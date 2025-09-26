@@ -1,0 +1,13 @@
+{
+  "name": "load-balancer",
+  "version": "1.0.0",
+  "description": "Test load balancer functionality for educational purposes",
+  "main": "server.js",
+  "author": "sharath.theegulla",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
